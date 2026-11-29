@@ -330,8 +330,3 @@ Daftar ini jujur dan sengaja saya tulis:
 Pekerjaan rekonsiliasi Redis dan database, penyimpanan status order yang gagal di database, refresh token,
 endpoint metrik di worker, dead-letter queue dan dashboard antrean, OpenTelemetry untuk tracing penuh, event
 `order.confirmed` ke Kafka untuk konsumen lain (notifikasi, analitik), dan CI di GitHub Actions.
-
-## Yang saya pelajari
-
-**[ISI dengan kata-kata Anda sendiri, 3 sampai 5 kalimat. Contoh arah: bagaimana rasanya melihat 201 order untuk
-stok 10, kenapa keputusan harus dipindahkan ke database, apa yang mengejutkan dari antrean dan retry.]**
